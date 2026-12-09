@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Europe/Sofia",
+  "rom": {
+    "device": "ASUS ME302KL / duma",
+    "android": "10",
+    "lineage": "17.1-20230306-UNOFFICIAL-duma"
+  },
+  "uptime_seconds_at_start": 346020.77,
+  "boot_reason_reported": "shutdown,battery",
+  "hash_checks": {
+    "/vendor/bin/sensors.qcom": {
+      "expected_sha256": "6bb266619a744ca166f1e71e39897fb0205a4ddaecb993034f96711ce9228607",
+      "observed_sha256": "6bb266619a744ca166f1e71e39897fb0205a4ddaecb993034f96711ce9228607",
+      "matches": true
+    },
+    "/system/lib/libbluetooth.so": {
+      "expected_sha256": "6b3ba17faa92a477d5243e6615a7ddefb28553699264b31be728be1317d4f3a5",
+      "observed_sha256": "6b3ba17faa92a477d5243e6615a7ddefb28553699264b31be728be1317d4f3a5",
+      "matches": true
+    },
+    "/vendor/lib/hw/android.hardware.gnss@1.0-impl.so": {
+      "expected_sha256": "9d2242bd420d18a4354e56cfa5a804a16abf2e1cb003ee5d341d58f9e48c50b2",
+      "observed_sha256": "9d2242bd420d18a4354e56cfa5a804a16abf2e1cb003ee5d341d58f9e48c50b2",
+      "matches": true
+    },
+    "/vendor/lib/hw/gps.msm8960.so": {
+      "expected_sha256": "0dc65723709bac4b8574bcedb9285a72405f6ee7d4d7f26965d5405667e70016",
+      "observed_sha256": "0dc65723709bac4b8574bcedb9285a72405f6ee7d4d7f26965d5405667e70016",
+      "matches": true
+    },
+    "/vendor/lib/hw/gps.msm8960.base.so": {
+      "expected_sha256": "d251c672b0baf911aff7e57086bcab2b349a3040d370d99e30019dd3ea157178",
+      "observed_sha256": "d251c672b0baf911aff7e57086bcab2b349a3040d370d99e30019dd3ea157178",
+      "matches": true
+    },
+    "/vendor/lib/libgps.utils.so": {
+      "expected_sha256": "10c99e64ad4643e70377980fbc4debd36c41b91c7e6f835481ebd71f2d5ee77c",
+      "observed_sha256": "10c99e64ad4643e70377980fbc4debd36c41b91c7e6f835481ebd71f2d5ee77c",
+      "matches": true
+    },
+    "/system/etc/gps_debug.conf": {
+      "expected_sha256": "02624280a6fe40c2587dd4acebce0119bcc779a70cae4f5fd26aec94b2b9b679",
+      "observed_sha256": "02624280a6fe40c2587dd4acebce0119bcc779a70cae4f5fd26aec94b2b9b679",
+      "matches": true
+    },
+    "/vendor/build.prop": {
+      "expected_sha256": "eeff1b8c29532aa74dcfe5edee7daeda698a27d8b14fb1f4e0513086a212785a",
+      "observed_sha256": "eeff1b8c29532aa74dcfe5edee7daeda698a27d8b14fb1f4e0513086a212785a",
+      "matches": true
+    },
+    "/vendor/etc/init/me302kl-cellular-disabled.rc": {
+      "expected_sha256": "184e63aefe14815179372157ceb0865005f3768c1435acc16025a804637ffeee",
+      "observed_sha256": "184e63aefe14815179372157ceb0865005f3768c1435acc16025a804637ffeee",
+      "matches": true
+    },
+    "/system/product/overlay/Me302klConfigurator/Me302klConfiguratorOverlay.apk": {
+      "expected_sha256": "105fa4a3ac1a1d407c23f3f248aca4a1b318039bc20d3ca3a50e3c9422cd88f9",
+      "observed_sha256": "105fa4a3ac1a1d407c23f3f248aca4a1b318039bc20d3ca3a50e3c9422cd88f9",
+      "matches": true
+    },
+    "/vendor/etc/media_codecs.xml": {
+      "expected_sha256": "61b54df613f6a0b8a4084562a0583067e12ba6a714868e44e72fc0f79c7f22e9",
+      "observed_sha256": "61b54df613f6a0b8a4084562a0583067e12ba6a714868e44e72fc0f79c7f22e9",
+      "matches": true
+    },
+    "/vendor/lib/libnetmgr.so": {
+      "expected_sha256": "b0e7c0f6932f4829c83bdc0719ae67dd7d50386b75dda41b43272c00d8a3528f",
+      "observed_sha256": "b0e7c0f6932f4829c83bdc0719ae67dd7d50386b75dda41b43272c00d8a3528f",
+      "matches": true
+    },
+    "/vendor/lib/libloc_eng.so": {
+      "expected_sha256": "738150c1cfc134a473b7591f962a083edb5e809f1691dc9e10c5d0197329df6a",
+      "observed_sha256": "738150c1cfc134a473b7591f962a083edb5e809f1691dc9e10c5d0197329df6a",
+      "matches": true
+    },
+    "/vendor/lib/libloc_core.so": {
+      "expected_sha256": "bda70bd2e651f768648e76fc57c771d6ba6c2084a439c971e9c0cb6f4298a0d1",
+      "observed_sha256": "bda70bd2e651f768648e76fc57c771d6ba6c2084a439c971e9c0cb6f4298a0d1",
+      "matches": true
+    },
+    "/vendor/lib/libloc_api_v02.so": {
+      "expected_sha256": "057dc76d46efb8b577f91e13d76d16d87b464897fa22e1d8ac65d13ba371705d",
+      "observed_sha256": "057dc76d46efb8b577f91e13d76d16d87b464897fa22e1d8ac65d13ba371705d",
+      "matches": true
+    },
+    "/vendor/lib/libloc_ds_api.so": {
+      "expected_sha256": "81fc15c00f256c0a0bd6e5a08d24238c4291046000f015296501bfe45ca5d24f",
+      "observed_sha256": "81fc15c00f256c0a0bd6e5a08d24238c4291046000f015296501bfe45ca5d24f",
+      "matches": true
+    },
+    "/dev/block/mmcblk0p14": {
+      "expected_sha256": "d2cacd5c413e13a17489b7161062f2e9edbe53c3044c33368380d66df80b8cfc",
+      "observed_sha256": "d2cacd5c413e13a17489b7161062f2e9edbe53c3044c33368380d66df80b8cfc",
+      "matches": true
+    },
+    "/vendor/lib/libOmxVdec.so": {
+      "expected_sha256": "4437d8b36695ffd0e528b22eb4f305fd2836356ed2fbff8b4a783faca0fcf476",
+      "observed_sha256": "4437d8b36695ffd0e528b22eb4f305fd2836356ed2fbff8b4a783faca0fcf476",
+      "matches": true
+    },
+    "/vendor/firmware/vidc.mdt": {
+      "expected_sha256": "5b5568794e7210795216f220aa7a0b4a1623f8484460fc55780fa38b37437701",
+      "observed_sha256": "5b5568794e7210795216f220aa7a0b4a1623f8484460fc55780fa38b37437701",
+      "matches": true
+    }
+  },
+  "crash_buffer_bytes": 0,
+  "reported_anrs_since_boot": 0,
+  "latest_tombstone_date": "2026-11-12",
+  "dropbox_tags": {
+    "keymaster": 42,
+    "system_server_strictmode": 59,
+    "system_app_strictmode": 68,
+    "system_server_lowmem": 1,
+    "system_app_wtf": 2
+  },
+  "storage": {
+    "data_available_KiB": 6679148,
+    "data_used_percent": 43,
+    "system_superblock_state": "clean",
+    "online_check_only": true,
+    "ext4_error_counters_exposed": false
+  },
+  "battery": {
+    "reported_full_mAh": 3843,
+    "design_mAh": 6760,
+    "full_to_design_percent": 56.8,
+    "cycles": 1090,
+    "temperature_C": 20.5,
+    "since_charge_battery_seconds": 95219.555,
+    "since_charge_uptime_seconds": 1580.465,
+    "screen_on_seconds": 125.262,
+    "discharge_percent_bounds": [
+      16,
+      17
+    ],
+    "gauge_discharge_mAh": 725,
+    "power_model_not_reliable": true
+  },
+  "memory": {
+    "status": "normal_at_capture",
+    "swap_total_KiB": 520908,
+    "swap_used_KiB": 120620,
+    "historical_lowmem_events": 1,
+    "lowmem_event_date": "2026-12-07 23:12:57",
+    "dex2oat_PSS_KiB_in_lowmem_dump": 922186
+  },
+  "cpu_sample": {
+    "seconds_approx": 5,
+    "jiffy_deltas": [
+      12,
+      0,
+      8,
+      488,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "busy_percent_all_cores": 3.9,
+    "iowait_percent": 1.2
+  },
+  "services": {
+    "legacy_thermald_running": true,
+    "thermal_HAL_ready": false,
+    "bluetooth_enabled": false,
+    "bluetooth_crashes_reported": 0,
+    "GNSS_started": false,
+    "SensorService_wakelock_held": false,
+    "ril_and_netmgr_disabled": true
+  },
+  "wifi": {
+    "enabled": true,
+    "connected": false,
+    "owner_explanation": "No suitable saved network at current location",
+    "hal_crashes": 0,
+    "supplicant_crashes": 0,
+    "wificond_crashes": 0,
+    "hal_client_setup_failures": 1
+  },
+  "security_observed": {
+    "android_security_patch": "2023-02-05",
+    "selinux": "Permissive",
+    "userdata_encrypted": false,
+    "rooted_debugging_enabled_by_owner_preference": true
+  },
+  "diagnostic_changes": [
+    "ADB daemon restarted as root to read restricted diagnostics; no tablet reboot, ROM or user setting edits"
+  ],
+  "limitations": [
+    "No hardware stress, physical battery inspection, reboot/sleep/reconnection test, Bluetooth microphone, outdoor GNSS, camera capture, DRM licence or HDMI retest",
+    "Online filesystem observation, no fsck on mounted filesystems",
+    "Raw logs contain private data and remain local"
+  ]
+}

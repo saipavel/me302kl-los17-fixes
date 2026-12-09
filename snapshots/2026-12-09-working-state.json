@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-12-09",
+  "timezone": "Europe/Sofia",
+  "baseline": "2026-11-12-working-state.json",
+  "verification": "../evidence/health-2026-12-09.json",
+  "state": "19 hashes matched baseline; core configuration checked; no new repair installed",
+  "verified_hashes": {
+    "/vendor/bin/sensors.qcom": "6bb266619a744ca166f1e71e39897fb0205a4ddaecb993034f96711ce9228607",
+    "/system/lib/libbluetooth.so": "6b3ba17faa92a477d5243e6615a7ddefb28553699264b31be728be1317d4f3a5",
+    "/vendor/lib/hw/android.hardware.gnss@1.0-impl.so": "9d2242bd420d18a4354e56cfa5a804a16abf2e1cb003ee5d341d58f9e48c50b2",
+    "/vendor/lib/hw/gps.msm8960.so": "0dc65723709bac4b8574bcedb9285a72405f6ee7d4d7f26965d5405667e70016",
+    "/vendor/lib/hw/gps.msm8960.base.so": "d251c672b0baf911aff7e57086bcab2b349a3040d370d99e30019dd3ea157178",
+    "/vendor/lib/libgps.utils.so": "10c99e64ad4643e70377980fbc4debd36c41b91c7e6f835481ebd71f2d5ee77c",
+    "/system/etc/gps_debug.conf": "02624280a6fe40c2587dd4acebce0119bcc779a70cae4f5fd26aec94b2b9b679",
+    "/vendor/build.prop": "eeff1b8c29532aa74dcfe5edee7daeda698a27d8b14fb1f4e0513086a212785a",
+    "/vendor/etc/init/me302kl-cellular-disabled.rc": "184e63aefe14815179372157ceb0865005f3768c1435acc16025a804637ffeee",
+    "/system/product/overlay/Me302klConfigurator/Me302klConfiguratorOverlay.apk": "105fa4a3ac1a1d407c23f3f248aca4a1b318039bc20d3ca3a50e3c9422cd88f9",
+    "/vendor/etc/media_codecs.xml": "61b54df613f6a0b8a4084562a0583067e12ba6a714868e44e72fc0f79c7f22e9",
+    "/vendor/lib/libnetmgr.so": "b0e7c0f6932f4829c83bdc0719ae67dd7d50386b75dda41b43272c00d8a3528f",
+    "/vendor/lib/libloc_eng.so": "738150c1cfc134a473b7591f962a083edb5e809f1691dc9e10c5d0197329df6a",
+    "/vendor/lib/libloc_core.so": "bda70bd2e651f768648e76fc57c771d6ba6c2084a439c971e9c0cb6f4298a0d1",
+    "/vendor/lib/libloc_api_v02.so": "057dc76d46efb8b577f91e13d76d16d87b464897fa22e1d8ac65d13ba371705d",
+    "/vendor/lib/libloc_ds_api.so": "81fc15c00f256c0a0bd6e5a08d24238c4291046000f015296501bfe45ca5d24f",
+    "/dev/block/mmcblk0p14": "d2cacd5c413e13a17489b7161062f2e9edbe53c3044c33368380d66df80b8cfc",
+    "/vendor/lib/libOmxVdec.so": "4437d8b36695ffd0e528b22eb4f305fd2836356ed2fbff8b4a783faca0fcf476",
+    "/vendor/firmware/vidc.mdt": "5b5568794e7210795216f220aa7a0b4a1623f8484460fc55780fa38b37437701"
+  },
+  "widevine": "Provisioning and playback not re-tested today; November validation retained as historical evidence",
+  "physical_function_tests": "Not repeated today; see health report limitations"
+}
